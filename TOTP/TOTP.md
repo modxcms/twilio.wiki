@@ -2,10 +2,10 @@
 
 Twilio Verify can be used to add Time-base One Time Passwords (TOTP) to your MODX site when either combined with the Login / Register snippet or by using it with MODX Manager users. 
 
-- [Challenge Page](/TOTP/Challenge.md)
-- [Create/Reset Token Page](/TOTP/Create-Reset.md)
-- [Profile Page](/TOTP/Profile.md)
-- [MODX Manager](/TOTP/Manager.md)
+- [Challenge Page](https://github.com/modxcms/twilio/wiki/TOTP_Challenge)
+- [Create/Reset Token Page](https://github.com/modxcms/twilio/wiki/TOTP_Create-Reset)
+- [Profile Page](https://github.com/modxcms/twilio/wiki/TOTP_Profile)
+- [MODX Manager Page](https://github.com/modxcms/twilio/wiki/TOTP_Manager)
 
 
 ## System Settings
