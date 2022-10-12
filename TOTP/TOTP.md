@@ -18,3 +18,6 @@ Twilio Verify can be used to add Time-base One Time Passwords (TOTP) to your MOD
 | twilio.totp_enforce        | Enforce 2FA for all users                                                                                 |
 | twilio.totp_email_on_login | Email a code to the user when they login                                                                  |
 | twilio.totp_challenge_page | Page ID of the challenge page                                                                             |
+## Login Flow
+
+[![Login Flow](https://raw.githubusercontent.com/wiki/modxcms/twilio/TOTP/twilio.flow.jpg)](https://raw.githubusercontent.com/wiki/modxcms/twilio/TOTP/twilio.flow.jpg)
